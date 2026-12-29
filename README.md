@@ -32,6 +32,10 @@ It gets there by being plain Win32 and GDI with no C runtime, no UI framework an
 
 Right-click it for every option. There is no settings window.
 
+## Download
+
+Get `RamMeter.exe` from the [latest release](https://github.com/KuekAn/RamMeter/releases/latest). It is unsigned, so Windows may show a SmartScreen warning. You can build it yourself instead.
+
 ## Build
 
 You need `gcc` and `windres` on your PATH. The portable [w64devkit](https://github.com/skeeto/w64devkit) works without installing anything. Then run:
@@ -55,3 +59,7 @@ To uninstall, untick **Start with Windows**, choose **Exit**, and delete the fol
 
 - Tested only on Windows 11 22H2.
 - The panel appears on the main taskbar only, and can cover app buttons if the taskbar is full.
+
+## Licence
+
+[MIT](LICENSE)
